@@ -1,19 +1,19 @@
 {
-    "version": "0.1.3",
+    "version": "0.1.4",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/jaisrajms/jaiscloud/releases/download/v0.1.3/jaiscloud-aws_0.1.3_windows_amd64.zip",
+            "url": "https://github.com/jaisrajms/jaiscloud/releases/download/v0.1.4/jaiscloud-aws_0.1.4_windows_amd64.zip",
             "bin": [
                 "jaiscloud-aws.exe"
             ],
-            "hash": "55bdb9976477e92a20885f0d0e032ceb4501e647591b4afbe29c069a22031bfc"
+            "hash": "6c61c116c405cfeb21cb7671d6b42fb96bf89a125fc5250609ebc0fccc31f391"
         },
         "arm64": {
-            "url": "https://github.com/jaisrajms/jaiscloud/releases/download/v0.1.3/jaiscloud-aws_0.1.3_windows_arm64.zip",
+            "url": "https://github.com/jaisrajms/jaiscloud/releases/download/v0.1.4/jaiscloud-aws_0.1.4_windows_arm64.zip",
             "bin": [
                 "jaiscloud-aws.exe"
             ],
-            "hash": "1cc2a6da87d2a7da2c29543c2e5ae76a332bd57fe82ce65dff37629a4bad12ec"
+            "hash": "f69acca56b627ee9f0f59a9899e25ca3451c48b2e8fee8b5dfb36314ffa77999"
         }
     },
     "homepage": "https://github.com/jaisrajms/jaiscloud",
